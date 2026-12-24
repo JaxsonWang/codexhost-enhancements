@@ -1,0 +1,28 @@
+{
+  "manifestVersion": 2,
+  "id": "desktop-enhancements",
+  "version": "0.3.0",
+  "name": {
+    "zh-CN": "CodexHost 增强",
+    "en": "CodexHost Enhancements"
+  },
+  "description": {
+    "zh-CN": "为 ChatGPT 桌面端的自定义模型服务商提供模型预设、推荐提示词、备选回答和会话标题增强",
+    "en": "Model presets, composer suggestions, alternative answers and link-aware titles for custom providers in ChatGPT Desktop."
+  },
+  "details": {
+    "zh-CN": "从「桌面增强」直接更新，早期「推荐提示词」用户请先停用单功能插件\n\n本地会话可重置为默认模型以使用跨模型预设，按 Tab 接受输入建议，在最新回答下展开备选\n\n原版提供模型映射时可自动生成备选，推荐和备选会额外使用模型额度，会话内容可能交给当前服务商，自动命名可能读取单个 HTTPS 链接的预览",
+    "en": "Updates Desktop Enhancements in place. Disable the older Composer Predictions plugin first. Use the default model set for presets, accept suggestions with Tab, and compare alternatives below the latest reply. Native model mappings enable automatic alternatives. Additional requests may incur charges and share context with your provider. Local titles may include an HTTPS page preview."
+  },
+  "categories": [
+    "workflow",
+    "interface"
+  ],
+  "desktop": {
+    "apiVersion": 1,
+    "script": "desktop.js",
+    "style": "desktop.css"
+  },
+  "author": "JaxsonWang",
+  "repository": "https://github.com/JaxsonWang/codexhost-enhancements"
+}

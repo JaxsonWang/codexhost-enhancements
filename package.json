@@ -1,0 +1,21 @@
+{
+  "name": "codexhost-enhancements",
+  "version": "0.3.0",
+  "description": "Model presets, prompt suggestions, alternative answers and link-aware titles for custom providers in Codex Desktop.",
+  "private": true,
+  "type": "module",
+  "author": "JaxsonWang",
+  "license": "MIT",
+  "repository": "https://github.com/JaxsonWang/codexhost-enhancements",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/build.mjs --check && npm test",
+    "package": "npm run check && node scripts/package.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "fflate": "0.8.4"
+  }
+}
